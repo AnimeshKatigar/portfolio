@@ -47,7 +47,7 @@ export const Work = [
     desc: "Software Engineer",
     date: "July 2022 - April 2025",
     content: [
-      "Working as a Software Engineer in the Jio Platforms, where I am responsible for developing and maintaining the web applications.",
+      "Worked as a Software Engineer in the Jio Platforms, where I was responsible for developing and maintaining the web applications.",
       "Led the development of JioStream Studio with Next.js, migrating old admin and creator portals to a unified, modern platform, while building the SuperAdmin portal from ground up to manage tenants, features, and plans for the Studio.",
       <span>
         Developed the team's website ({" "}
